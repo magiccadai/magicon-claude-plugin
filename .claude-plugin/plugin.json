@@ -1,0 +1,24 @@
+{
+  "name": "magicon",
+  "version": "1.0.0",
+  "description": "RF module and PCB design engines for Claude: transmit chains, receivers, T/R modules, link budgets, PCB stackups, heat, power delivery and standards checks, from a catalog of real parts. Every figure is computed by a solver, not recalled. Connects the MagicON MCP server and adds the skill that tells Claude when to call it and to check its draft before answering.",
+  "author": {
+    "name": "MagicON AI",
+    "email": "support@pcbgenerator.com",
+    "url": "https://pcbgenerator.com"
+  },
+  "homepage": "https://pcbgenerator.com/docs/guides/MCP_INTEGRATION/",
+  "repository": "https://github.com/magiccadai/magicon-claude-plugin",
+  "keywords": [
+    "rf",
+    "pcb",
+    "electronics",
+    "engineering",
+    "mcp",
+    "stackup",
+    "link-budget"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://pcbgenerator.com/privacy"
+}

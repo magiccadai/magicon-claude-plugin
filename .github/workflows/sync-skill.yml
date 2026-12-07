@@ -1,0 +1,21 @@
+name: Sync skill from the live server
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the live skill
+        run: curl -fsS https://api.pcbgenerator.com/api/mcp-skill/magicon/SKILL.md -o skills/magicon/SKILL.md
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet; then echo "Skill unchanged"; exit 0; fi
+          git config user.name "magicon-sync"
+          git config user.email "support@pcbgenerator.com"
+          git commit -am "Sync the magicon skill from the live server"
+          git push

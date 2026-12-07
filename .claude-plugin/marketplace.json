@@ -1,0 +1,15 @@
+{
+  "name": "magicon",
+  "description": "The MagicON plugin: RF module and PCB design engines for Claude.",
+  "owner": {
+    "name": "MagicON AI",
+    "email": "support@pcbgenerator.com"
+  },
+  "plugins": [
+    {
+      "name": "magicon",
+      "source": "./",
+      "description": "RF module and PCB design engines for Claude, with every figure computed by a solver."
+    }
+  ]
+}
