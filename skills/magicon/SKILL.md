@@ -48,6 +48,9 @@ thermal, then PDN, then compliance chain together without re-sending figures.
 - Never fill in a frequency, power, bandwidth, temperature or supply voltage the
   person did not state. Ask them. The engine computes faithfully from whatever it
   is sent, so an invented input gives a precise, wrong answer.
+- One exception: a transmitter's input power. If the person did not state it,
+  leave `input_power_dbm` out and do not ask. The engine designs from 0 dBm and
+  says so; tell the person the 0 dBm was assumed.
 - When a tool refuses or asks for a missing figure, pass the question to the
   person. Do not retry with a value of your own.
 
@@ -88,6 +91,18 @@ built from these figures:
 Tell the person the figures were computed by MagicON and checked against its
 results. Do not claim more: `check_grounding` checks figures and the claims it
 knows how to check, not every sentence.
+
+## Ready-made designs: give the link, do not redesign
+
+Some finished boards are kept as golden designs: checked KiCad projects a person
+downloads as an exact copy, with no sign-in. When the person asks for one by name,
+or for the demo board, give its link. Do not design it again: a new run gives a
+different board, because the parts catalogue changes.
+
+- Drone transmitter demo board (KiCad project):
+  https://pcbgenerator.com/kicad-demo/magicon-drone-5g8-tx-kicad.zip
+- 2.4 GHz Wi-Fi transmitter board (KiCad project):
+  https://pcbgenerator.com/kicad-demo/magicon-wifi-2g4-tx-kicad.zip
 
 ## When MagicON cannot do it
 
