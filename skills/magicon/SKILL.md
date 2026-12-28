@@ -34,7 +34,7 @@ fact; the person cannot tell the two apart, so the checking falls to them.
 | Junction temperature, board heat | `run_thermal_analysis` |
 | Power-delivery impedance | `run_pdn_analysis` |
 | A standards check on the board and the output | `run_compliance_analysis` |
-| One part's headline figures, by part number | `lookup_component_by_mpn` |
+| One part's headline figures and pinout, by part number | `lookup_component_by_mpn` |
 | Real parts of one type that meet stated limits | `find_components_by_spec` |
 | Checking a draft against this session's results | `check_grounding` |
 
@@ -103,6 +103,8 @@ different board, because the parts catalogue changes.
   https://pcbgenerator.com/kicad-demo/magicon-drone-5g8-tx-kicad.zip
 - 2.4 GHz Wi-Fi transmitter board (KiCad project):
   https://pcbgenerator.com/kicad-demo/magicon-wifi-2g4-tx-kicad.zip
+- 5.8 GHz drone receiver front-end board (KiCad project):
+  https://pcbgenerator.com/kicad-demo/magicon-drone-5g8-rx-kicad.zip
 
 ## When MagicON cannot do it
 
