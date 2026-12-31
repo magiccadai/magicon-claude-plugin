@@ -23,7 +23,7 @@ from memory.
 ## Try it
 
 - "Design a 5.8 GHz, 1 W transmit chain and give me the parts list."
-- "Design an X-band receiver and tell me its sensitivity."
+- "Design a 5.8 GHz receiver and tell me its sensitivity."
 - "Solve a stackup for 50 ohm microstrip, then check heat and power delivery."
 
 ## Limits
